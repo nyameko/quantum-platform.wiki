@@ -4,4 +4,4 @@ Search [issues](https://github.com/nyameko/quantum-platform/issues) and [PRs](ht
 
 For code contributions, use a review branch, include UI + API test coverage for any behavior change, ensure permissions are server-side, run Node/Python checks and explain migration/release implications. For docs, label capabilities as implemented, live-accepted, experimental or planned; link the source route, test and release evidence; keep command snippets executable and least-privilege. Do not overwrite historical migration tutorials to make them appear current.
 
-Read [Developer guide](Developer-guide.md) and [wiki publication policy](https://github.com/nyameko/quantum-platform/blob/main/docs/WIKI_PUBLISHING.md).
+Read [Developer guide](https://github.com/nyameko/quantum-platform/wiki/Developer-guide) and [wiki publication policy](https://github.com/nyameko/quantum-platform/blob/main/docs/WIKI_PUBLISHING.md).

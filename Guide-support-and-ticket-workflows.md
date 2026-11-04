@@ -34,4 +34,4 @@ Opening an issue is a **GitHub write action**, not a mere document search. The b
 
 Record whether the answer resolved the problem without a ticket, whether the issue was routed to the correct repository, and whether reproduction/source references were useful. Collect only the minimum telemetry and honor retention/security policies. Periodically turn verified resolutions into source-controlled troubleshooting documentation, not undocumented agent-only memory.
 
-See [Guide retrieval design](Guide-knowledge-and-source-ingestion.md), [support routing](Guide-assistance.md), [existing issue tracker](https://github.com/nyameko/quantum-platform/issues) and [repository contribution guide](https://github.com/nyameko/quantum-platform/blob/main/CONTRIBUTING.md).
+See [Guide retrieval design](https://github.com/nyameko/quantum-platform/wiki/Guide-knowledge-and-source-ingestion), [support routing](https://github.com/nyameko/quantum-platform/wiki/Guide-assistance), [existing issue tracker](https://github.com/nyameko/quantum-platform/issues) and [repository contribution guide](https://github.com/nyameko/quantum-platform/blob/main/CONTRIBUTING.md).

@@ -50,4 +50,4 @@ Use a curated test set across all five repositories: first-time signup, MFA/SSH 
 5. Run regression/evaluation and wrong-user tests; then enable for a limited test user cohort.
 6. Only afterwards add deliberate consent-based issue drafting or authenticated read-only runtime status tools.
 
-References: [public page manifest](guide-index.json), [Guide agent integration](Agent-and-Guide.md), [ACP ownership](https://github.com/nyameko/agent-control-plane/blob/main/docs/05-memory-state-and-storage.md).
+References: [public page manifest](https://github.com/nyameko/quantum-platform/blob/dev/docs/wiki/guide-index.json), [Guide agent integration](https://github.com/nyameko/quantum-platform/wiki/Agent-and-Guide), [ACP ownership](https://github.com/nyameko/agent-control-plane/blob/main/docs/05-memory-state-and-storage.md).
