@@ -1,5 +1,6 @@
 **Quantum Platform**
 - [Home](https://github.com/nyameko/quantum-platform/wiki/Home)
+- [Getting started](https://github.com/nyameko/quantum-platform/wiki/Getting-started)
 - [Account and access](https://github.com/nyameko/quantum-platform/wiki/Account-and-access)
 - [Researcher guide](https://github.com/nyameko/quantum-platform/wiki/Researcher-guide)
 - [Workbench and runs](https://github.com/nyameko/quantum-platform/wiki/Workbench-and-runs)

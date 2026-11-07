@@ -8,6 +8,7 @@ Quantum Platform provides the web experience, human identity, research programme
 
 | Task | Article |
 |---|---|
+| First visit: student, PI, account security and first CPU run | [Getting started](https://github.com/nyameko/quantum-platform/wiki/Getting-started) |
 | Create an account, join a programme, get resources | [Account and access](https://github.com/nyameko/quantum-platform/wiki/Account-and-access) |
 | Organize work and learn in the portal | [Researcher guide](https://github.com/nyameko/quantum-platform/wiki/Researcher-guide) |
 | Launch notebooks, submit work, retrieve results | [Workbench and runs](https://github.com/nyameko/quantum-platform/wiki/Workbench-and-runs) |
